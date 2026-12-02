@@ -1,175 +1,84 @@
-<div align="center">
+# Hey, I'm Harsh Shrivastava! 👋
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=280&color=0:000000,100:0F0F0F&text=HARSH%20SHRIVASTAVA&fontColor=00FF66&fontSize=55&animation=twinkling"/>
+### MERN Stack Developer | Problem Solver | Tech Enthusiast
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=32&duration=3500&pause=1000&color=00FF66&center=true&vCenter=true&width=900&lines=Hello+World!+I'm+Harsh+Shrivastava;Full+Stack+Developer;Open+Source+Enthusiast;Always+Learning+New+Technologies;Code.+Debug.+Deploy."/>
+I'm a Computer Science Engineering student and a passionate **MERN Stack Developer** interested in building modern, responsive, and user-friendly web applications.
 
-</div>
+Currently, I'm strengthening my Data Structures & Algorithms skills while expanding my knowledge of full-stack development, databases, and software engineering.
 
----
-
-# 💻 About Me
-
-<img align="right" width="350" src="https://media.giphy.com/media/L8K62iTDkzGX6/giphy.gif"/>
-
-```bash
-$ whoami
-
-Name        : Harsh Shrivastava
-Role        : Software Developer
-Languages   : Java, Python, JavaScript
-Backend     : Node.js
-Frontend    : React
-Database    : MySQL
-OS          : Linux
-Editor      : VS Code
-Status      : Learning Every Day
-```
-
-- 💻 Passionate Software Developer
-- 🌐 Full Stack Web Development
-- 📱 Building Modern Applications
-- 🚀 Open Source Contributor
-- ☕ Coffee + Code = ❤️
+I'm always excited to learn new technologies, work on interesting projects, and connect with people in the tech community.
 
 ---
 
-# ⚙️ Tech Stack
+### 🚀 About Me
 
-<p align="center">
-
-<img src="https://skillicons.dev/icons?i=java,python,cpp,js,react,nodejs,html,css,mysql,mongodb,git,github,vscode,linux,docker,firebase"/>
-
-</p>
-
----
-
-# 🚀 Featured Projects
-
-| 🚀 Project | 📌 Description |
-|------------|----------------|
-| 🌐 Portfolio Website | Personal Portfolio |
-| 🛒 E-Commerce Website | Shopping Platform |
-| 💬 Chat Application | Real-Time Messaging |
-| 📱 Android Project | Mobile Development |
-| 📊 Dashboard | Admin Analytics |
+- 💻 Focused on **Full Stack Web Development (MERN Stack)**
+- 🌱 Currently improving my **Data Structures & Algorithms** skills
+- 🗄️ Good understanding of **DBMS and SQL**
+- 🔨 Interested in building practical and innovative projects
+- 🎯 Continuously learning and improving my development skills
+- 🤝 Open to collaboration, internships, and professional opportunities
 
 ---
 
-# 📊 GitHub Analytics
+### 🛠️ Tech Stack
 
-<p align="center">
+**Frontend**
+- HTML5
+- CSS3
+- JavaScript
+- React.js
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=chartreuse-dark&hide_border=true"/>
+**Backend**
+- Node.js
+- Express.js
 
-<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=chartreuse-dark&hide_border=true"/>
+**Database**
+- MongoDB
+- SQL
 
-</p>
+**Computer Science Fundamentals**
+- Data Structures & Algorithms
+- DBMS
+- Object-Oriented Programming
 
----
-
-# 📈 Languages Used
-
-<p align="center">
-
-<img width="45%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=chartreuse-dark&hide_border=true"/>
-
-</p>
-
----
-
-# 📊 Contribution Graph
-
-<p align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&theme=chartreuse-dark"/>
-
-</p>
+**Tools**
+- Git
+- GitHub
+- VS Code
 
 ---
 
-# 🏆 GitHub Achievements
+### 📌 Featured Projects
 
-<p align="center">
+**1. Gourmet Recipe Finder 🍽️**
 
-<img src="https://github-profile-trophy.vercel.app/?username=YOUR_USERNAME&theme=matrix&column=4"/>
+A recipe discovery platform designed to help users explore different food recipes and find inspiration for their next meal.
 
-</p>
+**2. Text-to-Image Generation 🎨**
 
----
-
-# ⚡ Coding Summary
-
-<p align="center">
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=YOUR_USERNAME&theme=github_dark"/>
-
-</p>
+An AI-powered application that transforms text prompts into generated images, exploring the possibilities of AI and creative technology.
 
 ---
 
-# 🌍 Connect With Me
+### 📚 Currently Learning
 
-<p align="center">
-
-<a href="mailto:YOUR_EMAIL">
-
-<img src="https://img.shields.io/badge/Gmail-00FF66?style=for-the-badge&logo=gmail&logoColor=black"/>
-
-</a>
-
-<a href="https://github.com/YOUR_USERNAME">
-
-<img src="https://img.shields.io/badge/GitHub-00FF66?style=for-the-badge&logo=github&logoColor=black"/>
-
-</a>
-
-</p>
+- Advanced Data Structures & Algorithms
+- Full Stack Development with MERN
+- Writing efficient and optimized code
+- Improving problem-solving skills
 
 ---
 
-# 💡 Quote
+### 🤝 Connect With Me
 
-<p align="center">
-
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark"/>
-
-</p>
+- 📧 **Email:** [harshshrivastava745@gmail.com](mailto:harshshrivastava745@gmail.com)
+- 📸 **Instagram:** [@harshhh.07_](https://instagram.com/harshhh.07_)
 
 ---
 
-# 😂 Programming Joke
+### 💡 A Little About My Philosophy
 
-<p align="center">
+> Great developers are not just those who write code, but those who solve problems and never stop learning.
 
-<img src="https://readme-jokes.vercel.app/api?theme=dark"/>
-
-</p>
-
----
-
-# 👀 Visitors
-
-<p align="center">
-
-<img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&color=00FF66&style=for-the-badge"/>
-
-</p>
-
----
-
-# 🐍 Contribution Snake
-
-<p align="center">
-
-<img src="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-contribution-grid-snake-dark.svg"/>
-
-</p>
-
----
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=160&section=footer&color=0:000000,100:0F0F0F"/>
-
-</div>
+**Thanks for visiting my profile! Let's build something amazing.** 🚀
